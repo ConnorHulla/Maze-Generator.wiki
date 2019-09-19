@@ -181,21 +181,9 @@ delete the edge. I break this rule based on a random chance. The probability is 
 value was picked somewhat arbitrarily. For a really large maze, the probability of deleting a random edge is under .01%.
 
 If you find all paths, it can take a really long time for large mazes. Sometimes it doesn't, depends on your luck and how many solutions 
-are possible with the configuration we created.
+are possible with the configuration that was generated.
 
 
-
-
-Problems:
-
-1. The program has to redraw the maze whenever we print out a path. I need to layer multiple canvases over each other to fix this.
-one canvas for the maze, one canvas for the path. This way, I only have to redraw the path and the maze will stay
-2. The code itself could be cleaner. Instead of setting the boolean values that need to be drawn, the methods that draw the maze
-should take in boolean values and an index. Because there are multiple paths, we need an index so we can know which path to display.
-the boolean value will tell us if we want to print out the path.
-3. In order to generate a maze of a different size, you have to go back to the main menu. The main menu has a horizontal layout, I think 
-it should be verticle instead. 
-4. My union find isn't the most efficient one out there, but my graph library has union find, so I could use that instead of my own
 
 Features to add
 
