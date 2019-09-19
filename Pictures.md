@@ -25,7 +25,7 @@ Here's an example of that:
 ![multi](https://cdn.discordapp.com/attachments/353294523134377986/624092921888636928/MultipleSolutions.png)
 
 You can overlay the shortest path when displaying multiple solutions as well
-
+You can hide or display the path at any moment. Once displayed, it can be removed. You just click the button to display or remove the path..
 ![multishort](https://cdn.discordapp.com/attachments/353294523134377986/624092924560408576/MultipleSolutionsWithShortest.png)
 
 
